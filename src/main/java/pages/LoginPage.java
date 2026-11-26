@@ -12,14 +12,14 @@ public class LoginPage {
 		this.driver = driver;
 	}
 
-	public void enterUsername() {
+	public void enterUsername(String username) {
 		driver.findElement(usernameTextBox).clear();
-		driver.findElement(usernameTextBox).sendKeys("student");
+		driver.findElement(usernameTextBox).sendKeys(username);
 	}
 
-	public void enterPassword() {
+	public void enterPassword(String password) {
 		driver.findElement(passwordTextBox).clear();
-		driver.findElement(passwordTextBox).sendKeys("Password123");
+		driver.findElement(passwordTextBox).sendKeys(password);
 	}
 
 	public void clickLogin() {
