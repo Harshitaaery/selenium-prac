@@ -15,10 +15,10 @@ public class BaseTest {
 		driver.get("https://practicetestautomation.com/practice-test-login/");
 	}
 	
-	@AfterMethod
-	public void tearDown() {
-		if (driver != null) {
-			driver.quit();
-		}
-	}
+//	@AfterMethod
+//	public void tearDown() {
+//		if (driver != null) {
+//			driver.quit();
+//		}
+//	}
 }
