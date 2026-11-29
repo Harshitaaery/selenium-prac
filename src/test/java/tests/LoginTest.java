@@ -9,13 +9,23 @@ import pages.LoginPage;
 public class LoginTest extends BaseTest {
 	
 	@Test
-	public void testValidLogin() {T
+	public void testValidLogin() {
 		LoginPage lp = new LoginPage(driver);
 
-		lp.enterUsername("student");
-		lp.enterPassword("Password123");
+		lp.enterUsername("vibe coded UI");
+		lp.enterPassword("givemethejob");
 		lp.clickLogin();
 		System.out.println("Title of the page is: "+driver.getTitle());	
-		Assert.assertEquals(driver.getTitle(), "Logged In Successfully | Practice Test Automation");
+	    Assert.assertTrue(lp.isLoggedIn(), "Login did not reach the dashboard");
 	}
+	
+	@Test
+	public void testInvalidLogin() {
+		LoginPage lp = new LoginPage(driver);
+
+		lp.enterUsername("vibe coded UI");
+		lp.enterPassword("hey");
+		lp.clickLogin();	
+		Assert.assertEquals(lp.getErrorMessage(), "Invalid user ID or password.");	
+		}	
 }

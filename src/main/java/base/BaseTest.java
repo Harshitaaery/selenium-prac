@@ -12,13 +12,13 @@ public class BaseTest {
 	public void setUp() {
 		driver = new ChromeDriver();
 		driver.manage().window().maximize();
-		driver.get("https://practicetestautomation.com/practice-test-login/");
+		driver.get("https://harshitaaery.github.io/random-UI-for-automation-prac/");
 	}
 	
-//	@AfterMethod
-//	public void tearDown() {
-//		if (driver != null) {
-//			driver.quit();
-//		}
-//	}
+	@AfterMethod
+	public void tearDown() {
+		if (driver != null) {
+			driver.quit();
+		}
+	}
 }
